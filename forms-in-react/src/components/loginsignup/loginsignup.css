@@ -1,0 +1,137 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Main container */
+.container {
+  width: 360px;
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.header .text {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+}
+
+.header .underline {
+  width: 60px;
+  height: 4px;
+  background: #667eea;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Inputs */
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input,
+.password {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.input img,
+.password img {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.input input,
+.password input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Forgot password */
+.forget-password {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #555;
+}
+
+.forget-password span {
+  color: #667eea;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.forget-password span:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+.submit_container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+}
+
+.submit,
+.login {
+  width: 48%;
+  text-align: center;
+  padding: 10px 0;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Sign up button */
+.submit {
+  background: #667eea;
+  color: white;
+}
+
+.submit:hover {
+  background: #556cd6;
+}
+
+/* Login button */
+.login {
+  border: 1px solid #667eea;
+  color: #667eea;
+  background: transparent;
+}
+
+.login:hover {
+  background: #667eea;
+  color: white;
+}
+.gray{
+  background-color:#EAEAEA ;
+  color:#676767;
+}
